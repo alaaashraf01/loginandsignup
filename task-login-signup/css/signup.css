@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color:rgb(40, 56, 72);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.card {
+  background:rgb(40, 56, 72);
+  padding: 50px;
+  width: 80%;
+   max-width: 750px; 
+  box-shadow:#333;
+  text-align: center;
+}
+.input-group {
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.input-group input {
+  width: 90%;
+  padding: 0.7rem;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  background: transparent;
+  font-size: 0.95rem;
+  outline: none;
+}
+.heading{
+    color:aqua;
+    font-size: 40px;
+    font-weight: 500;
+}
+.button{
+width: 100%;
+color: aqua;
+padding: 5px;
+border-color:aqua ;
+font-weight: 600;
+cursor: pointer;
+margin-top: 5px;
+}
+.button:hover{
+  color: white;
+  background-color: aqua;
+  border-color: #fff;
+}
+
+
+
+.signup-link {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #333;
+}
+
+.signup-link a {
+   color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.signup-link a:hover{
+  text-decoration: underline;
+}
+
+.form-control {
+  border: 1px solid #ccc; 
+  box-shadow: none !important; 
+}
+
+.form-control:focus {
+  border: 3px solid rgb(21, 21, 124);  
+  outline: none;
+  box-shadow: none !important;
+}
